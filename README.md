@@ -1,71 +1,71 @@
-<h1 align="center">Hi, I'm Olivia Okechukwu</h1>
-<h3 align="center">Cybersecurity | Data Governance | Data Protection</h3>
+# Hi, I'm Olivia Okechukwu
 
-<p align="center">
-  Building practical approaches to protect information, strengthen data accountability,
-  and improve security and governance operations.
-</p>
+### Cybersecurity | Data Governance | Data Protection
+
+I work across cybersecurity, information protection and enterprise data governance, helping translate security and data protection requirements into practical controls, structured processes and measurable improvements.
 
 ---
 
-## About
+## About Me
 
-I am an information security professional with experience across cybersecurity risk assessments,
-incident response support, data loss prevention, third-party security reviews, and enterprise
-data governance.
+I am an information security professional with experience in cybersecurity risk assessments, incident response support, data loss prevention, third-party security reviews and enterprise data governance.
 
-My work and portfolio focus on translating security and data protection requirements into
-practical controls, clear documentation, measurable processes, and actionable remediation.
+My professional focus includes:
 
-- **Cybersecurity:** security assessments, incident investigation support, vulnerability management
-- **Data protection:** data classification, DLP concepts, information handling and control design
-- **Data governance:** critical data elements, ownership, stewardship, data quality and issue management
-- **Risk and assurance:** third-party reviews, control-gap analysis, audit evidence and remediation tracking
+- **Cybersecurity:** Security assessments, incident investigation support and vulnerability management.
+- **Data Protection:** Data classification, Data Loss Prevention (DLP), information protection and control design.
+- **Data Governance:** Critical data elements, data ownership, stewardship, data quality and governance issue management.
+- **Cyber Risk:** Third-party security reviews, control-gap analysis, audit evidence and remediation tracking.
 
-## Featured project
+## Featured Project
 
 ### Enterprise Data Governance & Classification Framework
 
-A practical portfolio framework demonstrating how an organisation can identify critical data,
-classify information, assign ownership, define quality rules and track governance issues.
+A practical enterprise data governance framework demonstrating how organisations can identify critical data, classify information, establish accountability, define data quality rules and manage governance issues.
 
-**Includes:** CDE register, data classification register, ownership and stewardship register,
-data dictionary, data quality rules, issue log, governance documentation and a Python validation script.
+**Project deliverables include:**
+- Critical Data Elements (CDE) register
+- Data classification register
+- Data ownership and stewardship register
+- Enterprise data dictionary
+- Data quality rules and validation
+- Governance issue log
+- Governance framework and classification standard
+- Python-based register validation script
 
-[View the project repository](https://github.com/oliviaoke/enterprise-data-governance-framework)
+**[Explore the Enterprise Data Governance Framework](https://github.com/oliviaoke/enterprise-data-governance-framework)**
 
-> Portfolio note: project records are synthetic and the framework is illustrative. It does not
-> contain employer, client, employee or customer information, and it is not presented as a
-> production deployment.
+> **Portfolio disclaimer:** This is an illustrative portfolio project using synthetic data. It contains no employer, client, employee or customer information and is not represented as a production deployment.
 
-## Areas of focus
+## Areas of Focus
 
 - Security operations and incident response
-- Data loss prevention and information protection
-- Data governance and data quality
-- Third-party cybersecurity risk
+- Data Loss Prevention and information protection
+- Enterprise data governance and data quality
+- Third-party cybersecurity risk management
 - Vulnerability and control-gap management
 - Security documentation and continuous improvement
 
-## Tools and technologies
+## Tools & Technologies
 
-`Microsoft Purview` · `Power BI` · `Python` · `Excel` · `Qualys` · `Cortex XDR` ·
-`Varonis` · `ServiceNow` · `Microsoft 365`
+`Microsoft Purview` · `Power BI` · `Python` · `Excel` · `Qualys` · `Cortex XDR` · `Varonis` · `ServiceNow` · `Microsoft 365`
 
-*Tools listed reflect areas of exposure and experience; individual projects will identify whether
-work is hands-on, conceptual, or simulated.*
+*My portfolio projects will distinguish between hands-on experience, conceptual frameworks and simulated lab exercises.*
 
-## What I'm building next
+## Upcoming Portfolio Projects
 
-- A Microsoft Purview-style DLP policy and testing lab using synthetic scenarios
-- A third-party cybersecurity risk assessment and remediation tracker
-- A vulnerability management prioritisation dashboard
-- An incident response investigation case study using fictional telemetry
+I am expanding my portfolio through practical projects focused on:
 
-## Connect
+1. **Microsoft Purview DLP Lab** – Data classification, DLP policies, sensitive information detection and policy testing.
+2. **Third-Party Cybersecurity Risk Assessment** – Vendor risk scoring, assessment workflows and remediation tracking.
+3. **Vulnerability Management Dashboard** – Risk prioritisation, remediation tracking and security reporting.
+4. **Incident Response Case Study** – Security alert investigation, evidence analysis, incident timelines and response recommendations.
 
-- GitHub: [@oliviaoke](https://github.com/oliviaoke)
-- LinkedIn: linkedin.com/in/olivia-okechukwu-343397123/
+## Connect With Me
+
+- **GitHub:** [@oliviaoke](https://github.com/oliviaoke)
+- **LinkedIn:** [Connect with me](https://linkedin.com/in/olivia-okechukwu-343397123/)
 
 ---
-<p align="center"><i>Practical security. Accountable data. Measurable improvement.</i></p>
+
+<p align="center"><i>Practical Security. Accountable Data. Measurable Improvement.</i></p>
