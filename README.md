@@ -65,7 +65,7 @@ work is hands-on, conceptual, or simulated.*
 ## Connect
 
 - GitHub: [@oliviaoke](https://github.com/oliviaoke)
-- LinkedIn: [Add your LinkedIn profile URL]
+- LinkedIn: linkedin.com/in/olivia-okechukwu-343397123/
 
 ---
 <p align="center"><i>Practical security. Accountable data. Measurable improvement.</i></p>
